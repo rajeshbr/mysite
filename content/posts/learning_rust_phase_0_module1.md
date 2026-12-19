@@ -52,7 +52,7 @@ There's one big difference from Java: Rust compiles to a native binary. There's 
 
 ---
 
-## Module 1: Syntax and Basics
+## Phase 1 Module 1: Syntax and Basics
 
 ### 1. Variables are immutable by default
 
