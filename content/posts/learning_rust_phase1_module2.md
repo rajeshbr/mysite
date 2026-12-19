@@ -1,6 +1,6 @@
 +++
 date = '2026-12-18T23:52:53Z'
-draft = true
+draft = false
 title = 'Learning_rust_phase1_module2'
 tags = ['Learn', 'rust']
 +++
