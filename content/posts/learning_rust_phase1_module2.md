@@ -1,7 +1,7 @@
 +++
 date = '2026-12-18T23:52:53Z'
 draft = false
-title = 'Learning_rust_phase1_module2'
+title = 'Learning Rust phase1 module 2'
 tags = ['Learn', 'rust']
 +++
 
