@@ -2,7 +2,7 @@
 date = '2026-12-18T23:52:53Z'
 draft = true
 title = 'Learning_rust_phase1_module2'
-tages = ['Learn', 'rust']
+tags = ['Learn', 'rust']
 +++
 
 # Module 2: Ownership and Borrowing
